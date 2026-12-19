@@ -1,0 +1,8 @@
+# ff_ios_bypass Full Xcode Source
+
+Bundle ID: com.studiotun.ff_ios_bypass
+Version: 1.0 (1)
+Minimum iOS: 15.0
+
+Build command:
+  chmod +x build.sh && ./build.sh

@@ -1,0 +1,9 @@
+Package: com.zaka.ffbypass
+Name: FF Bypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Hide jailbreak, injected dylib and debugger from FF anticheat; sniffs report endpoints.
+Maintainer: zaka
+Author: zaka
+Section: Tweaks
+Depends: mobilesubstrate
