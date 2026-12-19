@@ -1,8 +1,8 @@
 #!/bin/bash
 set -e
 
-PROJECT_NAME="ff_ios_bypass"
-SCHEME_NAME="ff_ios_bypass"
+PROJECT_NAME="ffpatch_ios_bypass"
+SCHEME_NAME="ffpatch_ios_bypass"
 BUILD_DIR="build"
 
 rm -rf "$BUILD_DIR" Payload "$PROJECT_NAME.ipa"
