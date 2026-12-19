@@ -1,0 +1,18 @@
+name: Build IZC IPA
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build unsigned app
+        run: |
+          xcodebuild -project ios/IZCStudio.xcodeproj -scheme IZCStudio -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/IZCStudio.app Payload/
+          zip -r IZCStudio-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IZCStudio-unsigned-IPA
+          path: IZCStudio-unsigned.ipa
